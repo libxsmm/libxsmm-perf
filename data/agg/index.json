@@ -1,9 +1,648 @@
 {
- "generated": "2026-12-13T18:35:40+00:00",
+ "generated": "2026-12-13T20:27:41+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
- "partitions": [],
- "tests": [],
- "branches": {},
+ "partitions": [
+  "arlh",
+  "rpl",
+  "cwf",
+  "emr",
+  "gnrap",
+  "zen5",
+  "gb300"
+ ],
+ "tests": [
+  {
+   "id": "F32-01",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-02",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-03",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-04",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-05",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-06",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-07",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-08",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-09",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-10",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-11",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-12",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-13",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-14",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-15",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-16",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-17",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-18",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-19",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-20",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-21",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-22",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-23",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-24",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-25",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-26",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-27",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-28",
+   "tool": "gemm_fused",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-01",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-02",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-03",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-04",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-05",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-06",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-07",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-08",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-09",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-10",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-11",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-12",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-13",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-14",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-01",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-02",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-03",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-04",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-05",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-06",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-07",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-08",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-09",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-10",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-11",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-12",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-13",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-14",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-15",
+   "tool": "gemm_fused",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-16",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-17",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-18",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-19",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F16-01",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F16-02",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F16-03",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F16-04",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F16-05",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F16-06",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-01",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-02",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-03",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-04",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-05",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-06",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-07",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-08",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-09",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-10",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-01",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-02",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-03",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-04",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-05",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-06",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-07",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-08",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "SP-01",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "SP-02",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "SP-03",
+   "tool": "spmm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "SP-04",
+   "tool": "spmm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "T-01",
+   "tool": "reduce",
+   "unit": "us/call",
+   "better": "lower"
+  },
+  {
+   "id": "T-02",
+   "tool": "reduce",
+   "unit": "us/call",
+   "better": "lower"
+  },
+  {
+   "id": "T-03",
+   "tool": "gather",
+   "unit": "us/call",
+   "better": "lower"
+  },
+  {
+   "id": "T-04",
+   "tool": "layernorm",
+   "unit": "us/call",
+   "better": "lower"
+  },
+  {
+   "id": "T-05",
+   "tool": "layernorm",
+   "unit": "us/call",
+   "better": "lower"
+  },
+  {
+   "id": "T-06",
+   "tool": "softmax",
+   "unit": "us/call",
+   "better": "lower"
+  },
+  {
+   "id": "T-07",
+   "tool": "softmax",
+   "unit": "us/call",
+   "better": "lower"
+  },
+  {
+   "id": "T-08",
+   "tool": "pending",
+   "unit": null,
+   "better": null
+  },
+  {
+   "id": "T-09",
+   "tool": "pending",
+   "unit": null,
+   "better": null
+  },
+  {
+   "id": "T-10",
+   "tool": "pending",
+   "unit": null,
+   "better": null
+  },
+  {
+   "id": "X-01",
+   "tool": "dispatch",
+   "unit": "cycles",
+   "better": "lower"
+  }
+ ],
+ "branches": {
+  "feature_perf_ci": {
+   "arlh": "82393347bce95cb3ccecb52584bffa61df7be17d",
+   "rpl": "82393347bce95cb3ccecb52584bffa61df7be17d",
+   "cwf": "82393347bce95cb3ccecb52584bffa61df7be17d",
+   "emr": "82393347bce95cb3ccecb52584bffa61df7be17d",
+   "gnrap": "82393347bce95cb3ccecb52584bffa61df7be17d",
+   "zen5": "82393347bce95cb3ccecb52584bffa61df7be17d",
+   "gb300": "82393347bce95cb3ccecb52584bffa61df7be17d"
+  }
+ },
+ "branch_info": {
+  "feature_perf_ci": {
+   "commits": 1,
+   "partitions": [
+    "arlh",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-13T20:14:02+00:00",
+   "sha": "82393347bce95cb3ccecb52584bffa61df7be17d",
+   "subject": "Perf dashboard: track branches (summary view, multi-branch trends, retention of inactive branches)",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "e8e5655aef993e4f160ed6917411b6969cdfaf07"
+  }
+ },
+ "branch_days": 90,
  "threshold": {
   "min": 0.03,
   "mad_factor": 4.0,
