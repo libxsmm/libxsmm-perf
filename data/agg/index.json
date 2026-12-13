@@ -1,0 +1,19 @@
+{
+ "generated": "2026-12-13T18:35:40+00:00",
+ "repo_url": "https://github.com/libxsmm/libxsmm",
+ "partitions": [],
+ "tests": [],
+ "branches": {},
+ "threshold": {
+  "min": 0.03,
+  "mad_factor": 4.0,
+  "window": 10
+ },
+ "status_codes": {
+  "o": "ok",
+  "n": "n/a",
+  "F": "FAIL",
+  "p": "pending",
+  "-": "missing"
+ }
+}
