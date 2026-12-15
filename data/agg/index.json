@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:54:18+00:00",
+ "generated": "2026-12-15T20:59:49+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -613,6 +613,15 @@
   }
  ],
  "branches": {
+  "feature_1137": {
+   "arl": "3ab932b9d81d88b37e66e268efb5c10c61dfe216",
+   "rpl": "3ab932b9d81d88b37e66e268efb5c10c61dfe216",
+   "cwf": "3ab932b9d81d88b37e66e268efb5c10c61dfe216",
+   "emr": "3ab932b9d81d88b37e66e268efb5c10c61dfe216",
+   "gnrap": "3ab932b9d81d88b37e66e268efb5c10c61dfe216",
+   "zen5": "3ab932b9d81d88b37e66e268efb5c10c61dfe216",
+   "gb300": "3ab932b9d81d88b37e66e268efb5c10c61dfe216"
+  },
   "feature_perf_ci": {
    "arl": "7d0b3b95f6344913ba731126682b2076dde1ef65",
    "rpl": "7d0b3b95f6344913ba731126682b2076dde1ef65",
@@ -633,6 +642,23 @@
   }
  },
  "branch_info": {
+  "feature_1137": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-15T20:54:29+00:00",
+   "sha": "3ab932b9d81d88b37e66e268efb5c10c61dfe216",
+   "subject": "Merge branch 'main' into main",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
+  },
   "feature_perf_ci": {
    "commits": 6,
    "partitions": [
