@@ -1,9 +1,8 @@
 {
- "generated": "2026-12-14T01:24:09+00:00",
+ "generated": "2026-12-15T06:06:43+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
-  "arlh",
   "rpl",
   "cwf",
   "emr",
@@ -615,22 +614,20 @@
  ],
  "branches": {
   "feature_perf_ci": {
-   "arl": "e4d1a0c4795339584195e5ff18e2366dc10d2703",
-   "arlh": "f372cb2a27b7bb85305649122b62610fdd02b78c",
-   "rpl": "e4d1a0c4795339584195e5ff18e2366dc10d2703",
-   "cwf": "e4d1a0c4795339584195e5ff18e2366dc10d2703",
-   "emr": "e4d1a0c4795339584195e5ff18e2366dc10d2703",
-   "gnrap": "e4d1a0c4795339584195e5ff18e2366dc10d2703",
-   "zen5": "e4d1a0c4795339584195e5ff18e2366dc10d2703",
-   "gb300": "e4d1a0c4795339584195e5ff18e2366dc10d2703"
+   "arl": "e257c9dc837d51aff7264d17e6e4a487f57b607e",
+   "rpl": "e257c9dc837d51aff7264d17e6e4a487f57b607e",
+   "cwf": "e257c9dc837d51aff7264d17e6e4a487f57b607e",
+   "emr": "e257c9dc837d51aff7264d17e6e4a487f57b607e",
+   "gnrap": "e257c9dc837d51aff7264d17e6e4a487f57b607e",
+   "zen5": "e257c9dc837d51aff7264d17e6e4a487f57b607e",
+   "gb300": "e257c9dc837d51aff7264d17e6e4a487f57b607e"
   }
  },
  "branch_info": {
   "feature_perf_ci": {
-   "commits": 3,
+   "commits": 1,
    "partitions": [
     "arl",
-    "arlh",
     "rpl",
     "cwf",
     "emr",
@@ -638,9 +635,9 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-14T01:18:50+00:00",
-   "sha": "e4d1a0c4795339584195e5ff18e2366dc10d2703",
-   "subject": "Perf CI: run the ARL tests on the arl partition (instead of arlh)",
+   "last_run": "2026-12-15T06:02:18+00:00",
+   "sha": "e257c9dc837d51aff7264d17e6e4a487f57b607e",
+   "subject": "Perf CI: review of #1138 (round 2): marked workdir cleanup, kill process group on timeout, flag lost JIT paths (n/a), SHA refs in trend, keyboard-accessible markers, ignore stale routes",
    "author": "Alexander Heinecke",
    "merge_base_main": "e8e5655aef993e4f160ed6917411b6969cdfaf07"
   }

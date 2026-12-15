@@ -82,9 +82,8 @@ function shade(delta, thr) {
 function resolve(part, ref) {
   const commits = part.commits;
   ref = (ref || "main").trim();
-  for (let i = commits.length - 1; i >= 0; --i) {
-    if (commits[i].branches.includes(ref)) return i;
-  }
+  const head = (part.heads || {})[ref];
+  if (head) return commits.findIndex((c) => c.sha === head);
   if (/^[0-9a-f]{6,40}$/i.test(ref)) {
     for (let i = commits.length - 1; i >= 0; --i) {
       if (commits[i].sha.startsWith(ref.toLowerCase())) return i;
@@ -93,17 +92,22 @@ function resolve(part, ref) {
   return -1;
 }
 
-// Default base of a commit: previous main commit, or the merge base (nearest older main commit).
+// Default base of a commit: previous main commit, or the latest measured main ancestor of the merge base.
 function defaultBase(part, i) {
   const c = part.commits[i];
-  if (!c.main && c.merge_base_main) {
-    const j = part.commits.findIndex((x) => x.sha === c.merge_base_main);
-    if (j >= 0) return j;
-  }
-  for (let j = i - 1; j >= 0; --j) {
-    if (part.commits[j].main) return j;
+  if (!c.main && (c.base_depth === null || c.base_depth === undefined)) return -1;
+  for (let j = c.main ? i - 1 : part.commits.length - 1; j >= 0; --j) {
+    const x = part.commits[j];
+    if (x.main && (c.main || x.depth <= c.base_depth)) return j;
   }
   return -1;
+}
+
+// First-parent order: main by depth, branch commits right after their merge base.
+function ancestryOrder(a, b) {
+  const base = (c) => (c.base_depth === null || c.base_depth === undefined) ? Infinity : c.base_depth;
+  return (base(a) - base(b)) || ((a.main ? 0 : 1) - (b.main ? 0 : 1)) || (a.depth - b.depth) ||
+    (a.run_time || "").localeCompare(b.run_time || "");
 }
 
 // Head vs. base of a test as speedup (above 1 is better).
@@ -177,7 +181,10 @@ async function overview(p) {
         const series = part.series[t.id];
         if (i < 0 || !series) return h("td", { className: "na" }, "");
         const st = statusOf(series, i);
-        if ("ok" !== st) return h("td", { className: "FAIL" === st ? "fail" : "na" }, st);
+        if ("ok" !== st) {
+          const lost = series.f[i] < 0;
+          return h("td", { className: "FAIL" === st || lost ? "fail" : "na", title: lost ? "no JIT path anymore (baseline was measured)" : undefined }, st);
+        }
         const d = series.d[i];
         return h("td", {
           className: "cell", style: { background: shade(d, series.thr[i]) },
@@ -200,16 +207,25 @@ async function trend(p) {
   const parts = await Promise.all(chosen.map(partition));
   const meta = state.index.tests.find((t) => t.id === test) || {};
 
-  const branchList = branch.split(",").map((b) => b.trim()).filter((b) => b && "main" !== b);
+  // refs are branch names or SHAs (compare/overview links); a SHA selects the branches of its commit
+  const branchList = [...new Set(branch.split(",").flatMap((ref) => {
+    ref = ref.trim();
+    if (!ref || "main" === ref) return [];
+    if (parts.some((part) => (part.heads || {})[ref])) return [ref];
+    return parts.flatMap((part) => {
+      const i = resolve(part, ref);
+      return i < 0 ? [] : part.commits[i].branches.filter((b) => b && "main" !== b);
+    });
+  }))];
 
-  // shared x axis: measured main and selected branch commits by commit time
+  // shared x axis: measured main and selected branch commits in first-parent order
   const picked = new Map();
   for (const part of parts) {
     for (const c of part.commits) {
       if ((c.main || branchList.some((b) => c.branches.includes(b))) && !picked.has(c.sha)) picked.set(c.sha, c);
     }
   }
-  const xs = [...picked.values()].sort((a, b) => (a.time || "").localeCompare(b.time || ""));
+  const xs = [...picked.values()].sort(ancestryOrder);
   const xOf = new Map(xs.map((c, k) => [c.sha, k]));
 
   const lines = [];
@@ -295,10 +311,12 @@ function chart(lines, xs, ylabel) {
     for (const q of pts) {
       const fill = q.f < 0 ? "#d00" : q.f > 0 ? "#0a0" : (l.hollow && !q.c.main) ? "#fff" : l.color;
       const url = commitUrl(q.c.sha);
-      svg.append(s("circle", { cx: X(q.x), cy: Y(q.y), r: q.f || l.hollow ? 4.5 : 3, fill, stroke: l.color, "stroke-width": 1.5,
-        onclick: () => { if (url) window.open(url, "_blank", "noopener"); } },
-      s("title", {}, l.label + "  " + q.c.sha.slice(0, 12) + "  " + day(q.c.time) + "\n" + (q.c.subject || "") +
-        "\n" + (q.c.branches || []).join(", ") + "\nvalue " + fmt(q.raw))));
+      const marker = s("circle", { cx: X(q.x), cy: Y(q.y), r: q.f || l.hollow ? 4.5 : 3, fill, stroke: l.color, "stroke-width": 1.5 },
+        s("title", {}, l.label + "  " + q.c.sha.slice(0, 12) + "  " + day(q.c.time) + "\n" + (q.c.subject || "") +
+          "\n" + (q.c.branches || []).join(", ") + "\nvalue " + fmt(q.raw)));
+      // native links: focusable and keyboard-activatable
+      svg.append(url ? s("a", { href: url, target: "_blank", rel: "noopener",
+        "aria-label": l.label + " " + q.c.sha.slice(0, 12) + " " + (q.c.subject || "") + ", value " + fmt(q.raw) }, marker) : marker);
     }
   }
   return svg;
@@ -333,7 +351,7 @@ async function branches() {
         }, g === null ? "measured" : pct(g - 1), worse || better ? h("span", { className: "small" }, " " + worse + "\u2193 " + better + "\u2191") : "");
       }));
   });
-  return [h("p", { className: "small" }, "Latest measured commit per branch vs. its merge base on main (main: vs. the previous main commit): geomean over all tests, and the number of tests slower\u2193/faster\u2191 than the noise threshold. Click a cell for the per-test comparison." +
+  return [h("p", { className: "small" }, "Latest run of each branch vs. its merge base on main, or the nearest measured main ancestor of it (main: vs. the previous main commit): geomean over all tests, and the number of tests slower\u2193/faster\u2191 than the noise threshold. Click a cell for the per-test comparison." +
       (state.index.branch_days ? " Branches without a run in the last " + state.index.branch_days + " days are hidden." : "")),
     h("table", { className: "grid" }, h("thead", {}, head), h("tbody", {}, rows))];
 }
@@ -379,7 +397,11 @@ async function compare(p) {
   return [controls, h("table", { className: "grid" }, h("thead", {}, headRow), h("tbody", {}, summary, rows))];
 }
 
+let routeSeq = 0;
+
 async function route() {
+  // a newer hash change supersedes this one
+  const seq = ++routeSeq;
   const { view, p } = params();
   const main = document.getElementById("main");
   document.querySelectorAll("header nav a").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#/" + view));
@@ -388,15 +410,16 @@ async function route() {
       state.index = await loadJSON("data/agg/index.json");
       document.getElementById("generated").textContent = "updated " + state.index.generated;
     }
+    if (seq !== routeSeq) return;
     if (!state.index.partitions.length) {
       main.replaceChildren(h("p", {}, "No results published yet."));
       return;
     }
     const views = { overview, branches, trend, compare };
     const content = await (views[view] || overview)(p);
-    main.replaceChildren(...content);
+    if (seq === routeSeq) main.replaceChildren(...content);
   } catch (err) {
-    main.replaceChildren(h("p", { className: "error" }, "Error: " + err.message));
+    if (seq === routeSeq) main.replaceChildren(h("p", { className: "error" }, "Error: " + err.message));
   }
 }
 
