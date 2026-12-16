@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:50:21+00:00",
+ "generated": "2026-12-16T16:23:53+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -632,13 +632,13 @@
    "gb300": "7d0b3b95f6344913ba731126682b2076dde1ef65"
   },
   "feature_rb_x86": {
-   "arl": "f6f0b8e48e6101c09385bcfcf90401283e45611f",
-   "rpl": "f6f0b8e48e6101c09385bcfcf90401283e45611f",
-   "cwf": "f6f0b8e48e6101c09385bcfcf90401283e45611f",
-   "emr": "f6f0b8e48e6101c09385bcfcf90401283e45611f",
-   "gnrap": "f6f0b8e48e6101c09385bcfcf90401283e45611f",
-   "zen5": "f6f0b8e48e6101c09385bcfcf90401283e45611f",
-   "gb300": "f6f0b8e48e6101c09385bcfcf90401283e45611f"
+   "arl": "b2b4e7fd1041e370771b01433105561691d4d47d",
+   "rpl": "b2b4e7fd1041e370771b01433105561691d4d47d",
+   "cwf": "b2b4e7fd1041e370771b01433105561691d4d47d",
+   "emr": "b2b4e7fd1041e370771b01433105561691d4d47d",
+   "gnrap": "b2b4e7fd1041e370771b01433105561691d4d47d",
+   "zen5": "b2b4e7fd1041e370771b01433105561691d4d47d",
+   "gb300": "b2b4e7fd1041e370771b01433105561691d4d47d"
   },
   "main": {
    "arl": "71e893d90dd6ac77a7ce951e86b857df5edf9e54",
@@ -686,7 +686,7 @@
    "merge_base_main": "e8e5655aef993e4f160ed6917411b6969cdfaf07"
   },
   "feature_rb_x86": {
-   "commits": 5,
+   "commits": 6,
    "partitions": [
     "arl",
     "rpl",
@@ -696,9 +696,9 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-16T07:44:58+00:00",
-   "sha": "f6f0b8e48e6101c09385bcfcf90401283e45611f",
-   "subject": "x86 jump_to_label: report LIBXSMM_ERR_BUFFER_TOO_SMALL instead of writing a jump past the code buffer; stop after a failed C prefetch guard; split-M test checks one in-tolerance result per shape on JIT runs",
+   "last_run": "2026-12-16T16:18:31+00:00",
+   "sha": "b2b4e7fd1041e370771b01433105561691d4d47d",
+   "subject": "x86 regblock: check code-buffer room before the next-tile C prefetch guard, no CLATE for K=0 (keeps -0 in C), document the sign of zero; split-M test verifies that the forced plans produce M strips with different N blocks",
    "author": "Alexander Heinecke",
    "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
   },
