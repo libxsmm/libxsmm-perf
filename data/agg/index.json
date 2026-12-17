@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:49:37+00:00",
+ "generated": "2026-12-17T01:23:21+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -610,6 +610,2406 @@
    "tool": "dispatch",
    "unit": "cycles",
    "better": "lower"
+  },
+  {
+   "id": "F32-29",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-30",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-31",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-32",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-33",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-34",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-35",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-36",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-37",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-38",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-39",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-40",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-41",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-42",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-43",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-44",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-45",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-46",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-47",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-48",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-49",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-50",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-51",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-52",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-53",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-54",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-55",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-56",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-57",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-58",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-59",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-60",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-61",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-62",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-63",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-64",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-65",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-66",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-67",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-68",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-69",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-70",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-71",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-72",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-73",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-74",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-75",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-76",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-77",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-78",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-79",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-80",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-81",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-82",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-83",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-84",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-85",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-86",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-87",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-88",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-89",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-90",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-91",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-92",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-93",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-94",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-95",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-96",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-97",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-98",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-99",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-100",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-101",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-102",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-103",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-104",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-105",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-106",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-107",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-108",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-109",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-110",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-111",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-112",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-113",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-114",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-115",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-116",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-117",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-118",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-119",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-120",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-121",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-122",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-123",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-124",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-125",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-126",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-127",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-128",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-129",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-130",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-131",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-132",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-133",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-134",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-135",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-136",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-137",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-138",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-139",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-140",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-141",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-142",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-143",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-144",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-145",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-146",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-147",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-148",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-149",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-150",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-151",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-152",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-153",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-154",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-155",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-156",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-157",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-158",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-159",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-160",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-161",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-162",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-163",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-164",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-165",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-166",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-167",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-168",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-169",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-170",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-171",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-172",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-173",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-174",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-175",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-176",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-177",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-178",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-179",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-180",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-181",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-182",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-183",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-184",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-185",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-186",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-187",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-188",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-189",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-190",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-191",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-192",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-193",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-194",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-195",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-196",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-197",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-198",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-199",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-200",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-201",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-202",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-203",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-204",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-205",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-206",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-207",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-208",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-209",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-210",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-211",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-212",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-213",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-214",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-215",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-216",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-217",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-218",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-219",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-220",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-221",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-222",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-223",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-224",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-225",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-226",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-227",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-228",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-229",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-230",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-231",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-232",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-233",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-234",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-235",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-236",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-237",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-238",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-239",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-240",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-241",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-242",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-243",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-244",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-245",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-246",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-247",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-248",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-249",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-250",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-251",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-252",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-253",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-254",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-255",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-256",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-257",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-258",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-259",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-260",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-261",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-262",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-263",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-264",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-265",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-266",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-267",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-268",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-269",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-270",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-271",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-272",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-273",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-274",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-275",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-276",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-277",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-278",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-279",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-280",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-281",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-282",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-283",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-284",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-285",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-286",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-287",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-288",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-289",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-290",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-291",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-292",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-293",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-294",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-295",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-296",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-297",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-298",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-299",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-300",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-301",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-302",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-303",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-304",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-305",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-306",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-307",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-308",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-309",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-310",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-311",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-312",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-313",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-314",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-315",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-316",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-317",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-318",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-319",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-320",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-321",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-322",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-323",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-324",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-325",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-326",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-327",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-328",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-329",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-330",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-331",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-332",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-333",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-334",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-335",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-336",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-337",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-338",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-339",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-340",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-341",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-342",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F32-343",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-15",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-16",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-17",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-18",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-19",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-20",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-21",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-22",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-23",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-24",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-25",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-26",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-27",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-28",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-29",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-30",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-31",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-32",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-33",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-34",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-35",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-36",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-37",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-38",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-39",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-40",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-41",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-42",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-43",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-44",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-45",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-46",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-47",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-48",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-49",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-50",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-51",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-52",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-53",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-54",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-55",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-56",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-57",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-58",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-59",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-60",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-61",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-62",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-63",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-64",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-65",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-66",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-67",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-68",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-69",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-70",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-71",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-72",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-73",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-74",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-75",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-76",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-77",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-78",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-79",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-80",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-81",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-82",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-83",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-84",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-85",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-86",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-87",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-88",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-89",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-90",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-91",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-92",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-93",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-94",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-95",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-96",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-97",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-98",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "F64-99",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
   }
  ],
  "branches": {
@@ -639,6 +3039,15 @@
    "gnrap": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
    "zen5": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
    "gb300": "7e39afc46ac3781368805afd6e71bfa2e4dab092"
+  },
+  "fix_perf_ci": {
+   "arl": "48af91830162356f83103d6b37490b4e537ef176",
+   "rpl": "48af91830162356f83103d6b37490b4e537ef176",
+   "cwf": "48af91830162356f83103d6b37490b4e537ef176",
+   "emr": "48af91830162356f83103d6b37490b4e537ef176",
+   "gnrap": "48af91830162356f83103d6b37490b4e537ef176",
+   "zen5": "48af91830162356f83103d6b37490b4e537ef176",
+   "gb300": "48af91830162356f83103d6b37490b4e537ef176"
   },
   "main": {
    "arl": "71e893d90dd6ac77a7ce951e86b857df5edf9e54",
@@ -699,6 +3108,23 @@
    "last_run": "2026-12-16T23:44:12+00:00",
    "sha": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
    "subject": "x86 register_jump_label: read the jump source through a pointer (no copy of uninitialized entries); regblock: copy the second strip only for two-strip candidates",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
+  },
+  "fix_perf_ci": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-17T01:10:01+00:00",
+   "sha": "48af91830162356f83103d6b37490b4e537ef176",
+   "subject": "Performance-regression CI: 500 cases (+400 FP32/FP64 register-blocking shapes from the PR #1139 sweeps: small M/N/K, M remainders, square, large K, NT, beta=0, strided BR, K thresholds)",
    "author": "Alexander Heinecke",
    "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
   },
