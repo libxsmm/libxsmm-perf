@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:21:07+00:00",
+ "generated": "2026-12-17T05:35:08+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -3032,13 +3032,13 @@
    "gb300": "7d0b3b95f6344913ba731126682b2076dde1ef65"
   },
   "feature_rb_x86": {
-   "arl": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
-   "rpl": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
-   "cwf": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
-   "emr": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
-   "gnrap": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
-   "zen5": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
-   "gb300": "7e39afc46ac3781368805afd6e71bfa2e4dab092"
+   "arl": "8b46f0a10b41f9b81dfdf8c2283be7c5459fb64a",
+   "rpl": "8b46f0a10b41f9b81dfdf8c2283be7c5459fb64a",
+   "cwf": "8b46f0a10b41f9b81dfdf8c2283be7c5459fb64a",
+   "emr": "8b46f0a10b41f9b81dfdf8c2283be7c5459fb64a",
+   "gnrap": "8b46f0a10b41f9b81dfdf8c2283be7c5459fb64a",
+   "zen5": "8b46f0a10b41f9b81dfdf8c2283be7c5459fb64a",
+   "gb300": "8b46f0a10b41f9b81dfdf8c2283be7c5459fb64a"
   },
   "fix_perf_ci": {
    "arl": "40aace21353542eee1bd4ca39d983253aee98fcb",
@@ -3095,7 +3095,7 @@
    "merge_base_main": "e8e5655aef993e4f160ed6917411b6969cdfaf07"
   },
   "feature_rb_x86": {
-   "commits": 9,
+   "commits": 10,
    "partitions": [
     "arl",
     "rpl",
@@ -3105,11 +3105,11 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-16T23:44:12+00:00",
-   "sha": "7e39afc46ac3781368805afd6e71bfa2e4dab092",
-   "subject": "x86 register_jump_label: read the jump source through a pointer (no copy of uninitialized entries); regblock: copy the second strip only for two-strip candidates",
+   "last_run": "2026-12-17T05:21:13+00:00",
+   "sha": "8b46f0a10b41f9b81dfdf8c2283be7c5459fb64a",
+   "subject": "Merge branch 'main' into feature_rb_x86",
    "author": "Alexander Heinecke",
-   "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
+   "merge_base_main": "e6176a191d1f1a1303f413b470926db6c0f62445"
   },
   "fix_perf_ci": {
    "commits": 2,
