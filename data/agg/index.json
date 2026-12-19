@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:16:24+00:00",
+ "generated": "2026-12-19T03:48:05+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -3022,6 +3022,15 @@
    "zen5": "ca94bd1e56ed860386133a5e4585398001aed990",
    "gb300": "ca94bd1e56ed860386133a5e4585398001aed990"
   },
+  "feature_clate": {
+   "arl": "dd1059b427d99a71e295cc664e7a16af0640f375",
+   "rpl": "dd1059b427d99a71e295cc664e7a16af0640f375",
+   "cwf": "dd1059b427d99a71e295cc664e7a16af0640f375",
+   "emr": "dd1059b427d99a71e295cc664e7a16af0640f375",
+   "gnrap": "dd1059b427d99a71e295cc664e7a16af0640f375",
+   "zen5": "dd1059b427d99a71e295cc664e7a16af0640f375",
+   "gb300": "dd1059b427d99a71e295cc664e7a16af0640f375"
+  },
   "feature_perf_ci": {
    "arl": "7d0b3b95f6344913ba731126682b2076dde1ef65",
    "rpl": "7d0b3b95f6344913ba731126682b2076dde1ef65",
@@ -3076,6 +3085,23 @@
    "subject": "Added explicit zeroing of the ZA register",
    "author": "stefan0re",
    "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
+  },
+  "feature_clate": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-19T03:34:47+00:00",
+   "sha": "dd1059b427d99a71e295cc664e7a16af0640f375",
+   "subject": "x86 GEMM: add C (beta=1) and column bias after the K loop for all precisions and AMX",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "202e6227ffb737de8ee25c631670c6b771154cae"
   },
   "feature_perf_ci": {
    "commits": 6,
