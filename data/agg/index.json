@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:19:45+00:00",
+ "generated": "2026-12-20T07:31:15+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -4698,6 +4698,552 @@
    "better": "higher"
   },
   {
+   "id": "B16-20",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-21",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-22",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-23",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-24",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-25",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-26",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-27",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-28",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-29",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-30",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-31",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-32",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-33",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-34",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-35",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-36",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-37",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-38",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-39",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-40",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-41",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-42",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-43",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-44",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-45",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-46",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-47",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-48",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-49",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-50",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-51",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-52",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-53",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-54",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-55",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-56",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-57",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-58",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-59",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-60",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-61",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-62",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-63",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-64",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-65",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-66",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-67",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-68",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-69",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-70",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-71",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-72",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-73",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-74",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-75",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-76",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-77",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-78",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-79",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-80",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-81",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-82",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-83",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-84",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-85",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-86",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-87",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-88",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-89",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-90",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-91",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-92",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-93",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-94",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-95",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-96",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-97",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-98",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-99",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-100",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-101",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-102",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-103",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-104",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-105",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-106",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-107",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-108",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-109",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "B16-110",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
    "id": "F16-01",
    "tool": "gemm",
    "unit": "GFLOP/s",
@@ -4794,6 +5340,312 @@
    "better": "higher"
   },
   {
+   "id": "I8-11",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-12",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-13",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-14",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-15",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-16",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-17",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-18",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-19",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-20",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-21",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-22",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-23",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-24",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-25",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-26",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-27",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-28",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-29",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-30",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-31",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-32",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-33",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-34",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-35",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-36",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-37",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-38",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-39",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-40",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-41",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-42",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-43",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-44",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-45",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-46",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-47",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-48",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-49",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-50",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-51",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-52",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-53",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-54",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-55",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-56",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-57",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-58",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-59",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-60",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "I8-61",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
    "id": "LP-01",
    "tool": "gemm",
    "unit": "GFLOP/s",
@@ -4837,6 +5689,558 @@
   },
   {
    "id": "LP-08",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-09",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-10",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-11",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-12",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-13",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-14",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-15",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-16",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-17",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-18",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-19",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-20",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-21",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-22",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-23",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-24",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-25",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-26",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-27",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-28",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-29",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-30",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-31",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-32",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-33",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-34",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-35",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-36",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-37",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-38",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-39",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-40",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-41",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-42",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-43",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-44",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-45",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-46",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-47",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-48",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-49",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-50",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-51",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-52",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-53",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-54",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-55",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-56",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-57",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-58",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-59",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-60",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-61",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-62",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-63",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-64",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-65",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-66",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-67",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-68",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-69",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-70",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-71",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-72",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-73",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-74",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-75",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-76",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-77",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-78",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-79",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-80",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-81",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-82",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-83",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-84",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-85",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-86",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-87",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-88",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-89",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-90",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-91",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-92",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-93",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-94",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-95",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-96",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-97",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-98",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-99",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "LP-100",
    "tool": "gemm",
    "unit": "GFLOP/s",
    "better": "higher"
@@ -4943,13 +6347,13 @@
    "gb300": "ca94bd1e56ed860386133a5e4585398001aed990"
   },
   "feature_clate": {
-   "arl": "8bf584c4adc7803c4e2f8eaebb43bfa28e414f64",
-   "rpl": "8bf584c4adc7803c4e2f8eaebb43bfa28e414f64",
-   "cwf": "8bf584c4adc7803c4e2f8eaebb43bfa28e414f64",
-   "emr": "8bf584c4adc7803c4e2f8eaebb43bfa28e414f64",
-   "gnrap": "8bf584c4adc7803c4e2f8eaebb43bfa28e414f64",
-   "zen5": "8bf584c4adc7803c4e2f8eaebb43bfa28e414f64",
-   "gb300": "8bf584c4adc7803c4e2f8eaebb43bfa28e414f64"
+   "arl": "8f6939a8274a508cef7f102afafd2903d5ce5e60",
+   "rpl": "8f6939a8274a508cef7f102afafd2903d5ce5e60",
+   "cwf": "8f6939a8274a508cef7f102afafd2903d5ce5e60",
+   "emr": "8f6939a8274a508cef7f102afafd2903d5ce5e60",
+   "gnrap": "8f6939a8274a508cef7f102afafd2903d5ce5e60",
+   "zen5": "8f6939a8274a508cef7f102afafd2903d5ce5e60",
+   "gb300": "8f6939a8274a508cef7f102afafd2903d5ce5e60"
   },
   "feature_perf_ci": {
    "arl": "7d0b3b95f6344913ba731126682b2076dde1ef65",
@@ -5007,7 +6411,7 @@
    "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
   },
   "feature_clate": {
-   "commits": 2,
+   "commits": 3,
    "partitions": [
     "arl",
     "rpl",
@@ -5017,9 +6421,9 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-19T04:58:58+00:00",
-   "sha": "8bf584c4adc7803c4e2f8eaebb43bfa28e414f64",
-   "subject": "perf suite: add FP32/FP64 full register block, K=8/12, medium K, and FP64 coverage cases (500 -> 820)",
+   "last_run": "2026-12-20T07:09:21+00:00",
+   "sha": "8f6939a8274a508cef7f102afafd2903d5ce5e60",
+   "subject": "AMX GEMM: address PR #1141 review comments",
    "author": "Alexander Heinecke",
    "merge_base_main": "202e6227ffb737de8ee25c631670c6b771154cae"
   },
