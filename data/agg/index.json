@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:54:56+00:00",
+ "generated": "2026-12-21T19:11:07+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6334,6 +6334,228 @@
    "tool": "dispatch",
    "unit": "cycles",
    "better": "lower"
+  },
+  {
+   "id": "RBL-01",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-02",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-03",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-04",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-05",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-06",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-07",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-08",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-09",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-10",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-11",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-12",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-13",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-14",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-15",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-16",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-17",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-18",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-19",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-20",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-21",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-22",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-23",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-24",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-25",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-26",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-27",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-28",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-29",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-30",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-31",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-32",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-33",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-34",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-35",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-36",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
+  },
+  {
+   "id": "RBL-37",
+   "tool": "gemm",
+   "unit": "GFLOP/s",
+   "better": "higher"
   }
  ],
  "branches": {
@@ -6374,13 +6596,13 @@
    "gb300": "61d68330113a8a2942be4a8610728b41c9ba827a"
   },
   "feature_rb_x86_allprec": {
-   "arl": "3307adfda139e03fbd7d182604830a9889392660",
-   "rpl": "3307adfda139e03fbd7d182604830a9889392660",
-   "cwf": "3307adfda139e03fbd7d182604830a9889392660",
-   "emr": "3307adfda139e03fbd7d182604830a9889392660",
-   "gnrap": "3307adfda139e03fbd7d182604830a9889392660",
-   "zen5": "3307adfda139e03fbd7d182604830a9889392660",
-   "gb300": "3307adfda139e03fbd7d182604830a9889392660"
+   "arl": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
+   "rpl": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
+   "cwf": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
+   "emr": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
+   "gnrap": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
+   "zen5": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
+   "gb300": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c"
   },
   "fix_perf_ci": {
    "arl": "40aace21353542eee1bd4ca39d983253aee98fcb",
@@ -6471,7 +6693,7 @@
    "merge_base_main": "895183b5d269fbbb4dc8ae48a1af84916b945f50"
   },
   "feature_rb_x86_allprec": {
-   "commits": 4,
+   "commits": 5,
    "partitions": [
     "arl",
     "rpl",
@@ -6481,9 +6703,9 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-21T15:28:40+00:00",
-   "sha": "3307adfda139e03fbd7d182604830a9889392660",
-   "subject": "x86 GEMM planner: K pack of AVX-512 quantized kernels as in the kloop kernel (flat I8xBF16 via VDPBF16PS: 2); check_sde.sh PRF_VSREF rejects reference runs that did not succeed (review)",
+   "last_run": "2026-12-21T18:45:04+00:00",
+   "sha": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
+   "subject": "generator_gemm_x86_regblock.h: defines at the top (review)",
    "author": "Alexander Heinecke",
    "merge_base_main": "7852229a52b65c158f454d69b8f7d7dda2dbc23f"
   },
