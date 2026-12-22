@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:28:43+00:00",
+ "generated": "2026-12-22T02:20:08+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6604,6 +6604,15 @@
    "zen5": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
    "gb300": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c"
   },
+  "fix_1136": {
+   "arl": "8e3ef798ae26a1f5af94b56e401e271bcdf93a53",
+   "rpl": "8e3ef798ae26a1f5af94b56e401e271bcdf93a53",
+   "cwf": "8e3ef798ae26a1f5af94b56e401e271bcdf93a53",
+   "emr": "8e3ef798ae26a1f5af94b56e401e271bcdf93a53",
+   "gnrap": "8e3ef798ae26a1f5af94b56e401e271bcdf93a53",
+   "zen5": "8e3ef798ae26a1f5af94b56e401e271bcdf93a53",
+   "gb300": "8e3ef798ae26a1f5af94b56e401e271bcdf93a53"
+  },
   "fix_perf_ci": {
    "arl": "40aace21353542eee1bd4ca39d983253aee98fcb",
    "rpl": "40aace21353542eee1bd4ca39d983253aee98fcb",
@@ -6708,6 +6717,23 @@
    "subject": "generator_gemm_x86_regblock.h: defines at the top (review)",
    "author": "Alexander Heinecke",
    "merge_base_main": "7852229a52b65c158f454d69b8f7d7dda2dbc23f"
+  },
+  "fix_1136": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-22T01:53:55+00:00",
+   "sha": "8e3ef798ae26a1f5af94b56e401e271bcdf93a53",
+   "subject": "x86 AMX GEMM: NVFP4xBF16 and MXHF8xBF16 BRGEMM (#1136)",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "851014bc1b4cacc768b8392b9025f0208626f508"
   },
   "fix_perf_ci": {
    "commits": 2,
