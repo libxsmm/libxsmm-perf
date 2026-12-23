@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:18:42+00:00",
+ "generated": "2026-12-23T17:15:54+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6632,13 +6632,13 @@
    "gb300": "48af91830162356f83103d6b37490b4e537ef176"
   },
   "main": {
-   "arl": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064",
-   "rpl": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064",
-   "cwf": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064",
-   "emr": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064",
-   "gnrap": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064",
-   "zen5": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064",
-   "gb300": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064"
+   "arl": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
+   "rpl": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
+   "cwf": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
+   "emr": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
+   "gnrap": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
+   "zen5": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
+   "gb300": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   }
  },
  "branch_info": {
@@ -6779,7 +6779,7 @@
    "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
   },
   "main": {
-   "commits": 8,
+   "commits": 9,
    "partitions": [
     "arl",
     "rpl",
@@ -6789,11 +6789,11 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-23T14:28:54+00:00",
-   "sha": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064",
-   "subject": "x86 AMX GEMM: NVFP4\u00d7BF16 and MXHF8\u00d7BF16 BRGEMM (#1136) (#1143)",
+   "last_run": "2026-12-23T16:48:20+00:00",
+   "sha": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
+   "subject": "GEMM dispatch: key extended-ABI descriptors on the full descriptor (fixes #1145) (#1146)",
    "author": "Alexander Heinecke",
-   "merge_base_main": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064"
+   "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   }
  },
  "branch_days": 90,
