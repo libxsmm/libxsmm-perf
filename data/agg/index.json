@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:15:54+00:00",
+ "generated": "2026-12-23T18:42:35+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6631,6 +6631,15 @@
    "zen5": "40aace21353542eee1bd4ca39d983253aee98fcb",
    "gb300": "48af91830162356f83103d6b37490b4e537ef176"
   },
+  "fix_ppc10_ci": {
+   "arl": "2e69ebb54f5eebe971380882fde86dd6d67a4de3",
+   "rpl": "2e69ebb54f5eebe971380882fde86dd6d67a4de3",
+   "cwf": "2e69ebb54f5eebe971380882fde86dd6d67a4de3",
+   "emr": "2e69ebb54f5eebe971380882fde86dd6d67a4de3",
+   "gnrap": "2e69ebb54f5eebe971380882fde86dd6d67a4de3",
+   "zen5": "2e69ebb54f5eebe971380882fde86dd6d67a4de3",
+   "gb300": "2e69ebb54f5eebe971380882fde86dd6d67a4de3"
+  },
   "main": {
    "arl": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
    "rpl": "d80172b7d8e1b50f0661de06a9dfa699c996f154",
@@ -6777,6 +6786,23 @@
    "subject": "Perf dashboard: keep tests of a group together (cases added to F32/F64 were listed as a second group)",
    "author": "Alexander Heinecke",
    "merge_base_main": "71e893d90dd6ac77a7ce951e86b857df5edf9e54"
+  },
+  "fix_ppc10_ci": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-23T18:16:28+00:00",
+   "sha": "2e69ebb54f5eebe971380882fde86dd6d67a4de3",
+   "subject": "Merge branch 'main' into fix_ppc10_ci",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   },
   "main": {
    "commits": 9,
