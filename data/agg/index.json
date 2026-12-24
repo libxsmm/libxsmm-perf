@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:42:35+00:00",
+ "generated": "2026-12-24T07:31:13+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6604,6 +6604,15 @@
    "zen5": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c",
    "gb300": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c"
   },
+  "feature_regblock_aarch64": {
+   "arl": "d915dabd6949b67b552b5fdf92e37fccce04d15a",
+   "rpl": "d915dabd6949b67b552b5fdf92e37fccce04d15a",
+   "cwf": "d915dabd6949b67b552b5fdf92e37fccce04d15a",
+   "emr": "d915dabd6949b67b552b5fdf92e37fccce04d15a",
+   "gnrap": "d915dabd6949b67b552b5fdf92e37fccce04d15a",
+   "zen5": "d915dabd6949b67b552b5fdf92e37fccce04d15a",
+   "gb300": "d915dabd6949b67b552b5fdf92e37fccce04d15a"
+  },
   "fix_1136": {
    "arl": "40b328e371291057a81a1cd25084ca05ff79b9be",
    "rpl": "40b328e371291057a81a1cd25084ca05ff79b9be",
@@ -6735,6 +6744,23 @@
    "subject": "generator_gemm_x86_regblock.h: defines at the top (review)",
    "author": "Alexander Heinecke",
    "merge_base_main": "7852229a52b65c158f454d69b8f7d7dda2dbc23f"
+  },
+  "feature_regblock_aarch64": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-24T07:03:55+00:00",
+   "sha": "d915dabd6949b67b552b5fdf92e37fccce04d15a",
+   "subject": "AArch64 MMLA kernel: direct A/B addressing, per-core MMLA cost",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   },
   "fix_1136": {
    "commits": 3,
