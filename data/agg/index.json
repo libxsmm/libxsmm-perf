@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:06:35+00:00",
+ "generated": "2026-12-25T08:59:49+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6631,6 +6631,15 @@
    "zen5": "896e7b741f2ae8b46a2d4e782f48eda88d8304fb",
    "gb300": "896e7b741f2ae8b46a2d4e782f48eda88d8304fb"
   },
+  "fix_nvl_f16": {
+   "arl": "5219ae3752ba2456b5514b0413d3a72f635d7c18",
+   "rpl": "5219ae3752ba2456b5514b0413d3a72f635d7c18",
+   "cwf": "5219ae3752ba2456b5514b0413d3a72f635d7c18",
+   "emr": "5219ae3752ba2456b5514b0413d3a72f635d7c18",
+   "gnrap": "5219ae3752ba2456b5514b0413d3a72f635d7c18",
+   "zen5": "5219ae3752ba2456b5514b0413d3a72f635d7c18",
+   "gb300": "5219ae3752ba2456b5514b0413d3a72f635d7c18"
+  },
   "fix_perf_ci": {
    "arl": "40aace21353542eee1bd4ca39d983253aee98fcb",
    "rpl": "40aace21353542eee1bd4ca39d983253aee98fcb",
@@ -6813,6 +6822,23 @@
    "subject": "tests/gemmext: reject NaN results in the numerical check",
    "author": "Alexander Heinecke",
    "merge_base_main": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064"
+  },
+  "fix_nvl_f16": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-25T08:32:24+00:00",
+   "sha": "5219ae3752ba2456b5514b0413d3a72f635d7c18",
+   "subject": "x86 GEMM F16 compute, F32 C: runtime ldc in split store; stricter split-store tests",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   },
   "fix_perf_ci": {
    "commits": 2,
