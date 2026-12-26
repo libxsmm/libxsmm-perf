@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T06:21:02+00:00",
+ "generated": "2026-12-26T07:33:53+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6632,13 +6632,13 @@
    "gb300": "896e7b741f2ae8b46a2d4e782f48eda88d8304fb"
   },
   "fix_nvl_f16": {
-   "arl": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
-   "rpl": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
-   "cwf": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
-   "emr": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
-   "gnrap": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
-   "zen5": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
-   "gb300": "439068b45bb92c2065a47a4e08f9edd04c2466a4"
+   "arl": "f2228904600b8ac747c234b1ae915ceb04ffc726",
+   "rpl": "f2228904600b8ac747c234b1ae915ceb04ffc726",
+   "cwf": "f2228904600b8ac747c234b1ae915ceb04ffc726",
+   "emr": "f2228904600b8ac747c234b1ae915ceb04ffc726",
+   "gnrap": "f2228904600b8ac747c234b1ae915ceb04ffc726",
+   "zen5": "f2228904600b8ac747c234b1ae915ceb04ffc726",
+   "gb300": "f2228904600b8ac747c234b1ae915ceb04ffc726"
   },
   "fix_perf_ci": {
    "arl": "40aace21353542eee1bd4ca39d983253aee98fcb",
@@ -6824,7 +6824,7 @@
    "merge_base_main": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064"
   },
   "fix_nvl_f16": {
-   "commits": 5,
+   "commits": 6,
    "partitions": [
     "arl",
     "rpl",
@@ -6834,9 +6834,9 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-26T05:57:02+00:00",
-   "sha": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
-   "subject": "reference GEMM: reject an F64 column bias",
+   "last_run": "2026-12-26T07:06:16+00:00",
+   "sha": "f2228904600b8ac747c234b1ae915ceb04ffc726",
+   "subject": "x86 F16 compute: fusion gate in the SIMD driver; reference epilogue types",
    "author": "Alexander Heinecke",
    "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   },
