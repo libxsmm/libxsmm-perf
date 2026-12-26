@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:45:14+00:00",
+ "generated": "2026-12-26T20:09:54+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6631,6 +6631,15 @@
    "zen5": "896e7b741f2ae8b46a2d4e782f48eda88d8304fb",
    "gb300": "896e7b741f2ae8b46a2d4e782f48eda88d8304fb"
   },
+  "fix_doc": {
+   "arl": "a5437de91d1e5f714d8c8e1820a19a6bfcb45cac",
+   "rpl": "a5437de91d1e5f714d8c8e1820a19a6bfcb45cac",
+   "cwf": "a5437de91d1e5f714d8c8e1820a19a6bfcb45cac",
+   "emr": "a5437de91d1e5f714d8c8e1820a19a6bfcb45cac",
+   "gnrap": "a5437de91d1e5f714d8c8e1820a19a6bfcb45cac",
+   "zen5": "a5437de91d1e5f714d8c8e1820a19a6bfcb45cac",
+   "gb300": "a5437de91d1e5f714d8c8e1820a19a6bfcb45cac"
+  },
   "fix_nvl_f16": {
    "arl": "f2228904600b8ac747c234b1ae915ceb04ffc726",
    "rpl": "f2228904600b8ac747c234b1ae915ceb04ffc726",
@@ -6822,6 +6831,23 @@
    "subject": "tests/gemmext: reject NaN results in the numerical check",
    "author": "Alexander Heinecke",
    "merge_base_main": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064"
+  },
+  "fix_doc": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-26T19:45:10+00:00",
+   "sha": "a5437de91d1e5f714d8c8e1820a19a6bfcb45cac",
+   "subject": "documentation: LIBXSMM assumes x86-64-v3; VZEROUPPER is the caller's responsibility when mixing with legacy SSE code",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "870605482e237f76030153276c612046f35b5748"
   },
   "fix_nvl_f16": {
    "commits": 6,
