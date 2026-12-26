@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:59:45+00:00",
+ "generated": "2026-12-26T06:21:02+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6632,13 +6632,13 @@
    "gb300": "896e7b741f2ae8b46a2d4e782f48eda88d8304fb"
   },
   "fix_nvl_f16": {
-   "arl": "0b20ff241c24da9def217616968b5a45202e3ad1",
-   "rpl": "0b20ff241c24da9def217616968b5a45202e3ad1",
-   "cwf": "0b20ff241c24da9def217616968b5a45202e3ad1",
-   "emr": "0b20ff241c24da9def217616968b5a45202e3ad1",
-   "gnrap": "0b20ff241c24da9def217616968b5a45202e3ad1",
-   "zen5": "0b20ff241c24da9def217616968b5a45202e3ad1",
-   "gb300": "0b20ff241c24da9def217616968b5a45202e3ad1"
+   "arl": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
+   "rpl": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
+   "cwf": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
+   "emr": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
+   "gnrap": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
+   "zen5": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
+   "gb300": "439068b45bb92c2065a47a4e08f9edd04c2466a4"
   },
   "fix_perf_ci": {
    "arl": "40aace21353542eee1bd4ca39d983253aee98fcb",
@@ -6824,7 +6824,7 @@
    "merge_base_main": "4b2b2de0a88bdafeeafeda55ad08e7fb76ff9064"
   },
   "fix_nvl_f16": {
-   "commits": 4,
+   "commits": 5,
    "partitions": [
     "arl",
     "rpl",
@@ -6834,9 +6834,9 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-26T02:32:24+00:00",
-   "sha": "0b20ff241c24da9def217616968b5a45202e3ad1",
-   "subject": "xgemm tests: ReLU bitmask stride independent of a padded C",
+   "last_run": "2026-12-26T05:57:02+00:00",
+   "sha": "439068b45bb92c2065a47a4e08f9edd04c2466a4",
+   "subject": "reference GEMM: reject an F64 column bias",
    "author": "Alexander Heinecke",
    "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   },
