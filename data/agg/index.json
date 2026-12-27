@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T05:04:06+00:00",
+ "generated": "2026-12-27T05:32:13+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6641,13 +6641,13 @@
    "gb300": "3f4f318121b0056864b5fe34e0bfc209cc0693cb"
   },
   "fix_nvl_f16": {
-   "arl": "a5a3127dbf4915eeb237dc00b74e3df6d549e60c",
-   "rpl": "a5a3127dbf4915eeb237dc00b74e3df6d549e60c",
-   "cwf": "a5a3127dbf4915eeb237dc00b74e3df6d549e60c",
-   "emr": "a5a3127dbf4915eeb237dc00b74e3df6d549e60c",
-   "gnrap": "a5a3127dbf4915eeb237dc00b74e3df6d549e60c",
-   "zen5": "a5a3127dbf4915eeb237dc00b74e3df6d549e60c",
-   "gb300": "a5a3127dbf4915eeb237dc00b74e3df6d549e60c"
+   "arl": "18f3555b7cbed6b4b6654d1067e617d4aeb65b36",
+   "rpl": "18f3555b7cbed6b4b6654d1067e617d4aeb65b36",
+   "cwf": "18f3555b7cbed6b4b6654d1067e617d4aeb65b36",
+   "emr": "18f3555b7cbed6b4b6654d1067e617d4aeb65b36",
+   "gnrap": "18f3555b7cbed6b4b6654d1067e617d4aeb65b36",
+   "zen5": "18f3555b7cbed6b4b6654d1067e617d4aeb65b36",
+   "gb300": "18f3555b7cbed6b4b6654d1067e617d4aeb65b36"
   },
   "fix_perf_ci": {
    "arl": "40aace21353542eee1bd4ca39d983253aee98fcb",
@@ -6860,11 +6860,11 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-27T01:02:41+00:00",
-   "sha": "a5a3127dbf4915eeb237dc00b74e3df6d549e60c",
-   "subject": "xgemm tests: NVL runner runs the F16 split-store regression outside sampling; padded multi-column shapes first",
+   "last_run": "2026-12-27T05:04:54+00:00",
+   "sha": "18f3555b7cbed6b4b6654d1067e617d4aeb65b36",
+   "subject": "xgemm tests: F16 bitmask errors survive retries; check C rows beyond M and past C",
    "author": "Alexander Heinecke",
-   "merge_base_main": "440add39f2bc4c0c804033945ba78b6619a79813"
+   "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   },
   "fix_perf_ci": {
    "commits": 2,
