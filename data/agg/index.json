@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:44:23+00:00",
+ "generated": "2026-12-27T19:03:45+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6605,13 +6605,13 @@
    "gb300": "d3ed21110118e04e0fc5f5bd76dca556d5378a0c"
   },
   "feature_regblock_aarch64": {
-   "arl": "015490b6557629512102e7dee04c539cc4ed2d7f",
-   "rpl": "015490b6557629512102e7dee04c539cc4ed2d7f",
-   "cwf": "015490b6557629512102e7dee04c539cc4ed2d7f",
-   "emr": "015490b6557629512102e7dee04c539cc4ed2d7f",
-   "gnrap": "015490b6557629512102e7dee04c539cc4ed2d7f",
-   "zen5": "015490b6557629512102e7dee04c539cc4ed2d7f",
-   "gb300": "015490b6557629512102e7dee04c539cc4ed2d7f"
+   "arl": "21e696f01f850e702e3923939b4c8aaf705df89f",
+   "rpl": "21e696f01f850e702e3923939b4c8aaf705df89f",
+   "cwf": "21e696f01f850e702e3923939b4c8aaf705df89f",
+   "emr": "21e696f01f850e702e3923939b4c8aaf705df89f",
+   "gnrap": "21e696f01f850e702e3923939b4c8aaf705df89f",
+   "zen5": "21e696f01f850e702e3923939b4c8aaf705df89f",
+   "gb300": "21e696f01f850e702e3923939b4c8aaf705df89f"
   },
   "fix_1136": {
    "arl": "40b328e371291057a81a1cd25084ca05ff79b9be",
@@ -6782,7 +6782,7 @@
    "merge_base_main": "7852229a52b65c158f454d69b8f7d7dda2dbc23f"
   },
   "feature_regblock_aarch64": {
-   "commits": 4,
+   "commits": 5,
    "partitions": [
     "arl",
     "rpl",
@@ -6792,11 +6792,11 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-27T07:18:07+00:00",
-   "sha": "015490b6557629512102e7dee04c539cc4ed2d7f",
-   "subject": "tile_sweep_a64.sh: pass NMAX/KMAX to br_sweep",
+   "last_run": "2026-12-27T18:37:33+00:00",
+   "sha": "21e696f01f850e702e3923939b4c8aaf705df89f",
+   "subject": "Merge branch 'main' into feature_regblock_aarch64",
    "author": "Alexander Heinecke",
-   "merge_base_main": "fae3bea45530de194a03a1fbcacc58ce932833b0"
+   "merge_base_main": "92ab1ea7b3f3af0b04f8b7c542d5c00c8f6b333b"
   },
   "fix_1136": {
    "commits": 3,
