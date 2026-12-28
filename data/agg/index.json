@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T05:00:58+00:00",
+ "generated": "2026-12-28T08:21:22+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6702,6 +6702,15 @@
    "gnrap": "aff9227e1119341a32a2d1de8b59c2b27142a2d3",
    "zen5": "aff9227e1119341a32a2d1de8b59c2b27142a2d3",
    "gb300": "aff9227e1119341a32a2d1de8b59c2b27142a2d3"
+  },
+  "test_f32_jit_break": {
+   "arl": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec",
+   "rpl": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec",
+   "cwf": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec",
+   "emr": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec",
+   "gnrap": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec",
+   "zen5": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec",
+   "gb300": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec"
   }
  },
  "branch_info": {
@@ -6974,6 +6983,23 @@
    "last_run": "2026-12-27T20:25:59+00:00",
    "sha": "aff9227e1119341a32a2d1de8b59c2b27142a2d3",
    "subject": "AArch64 register blocking planner and MMLA kernel with direct addressing (#1149)",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "aff9227e1119341a32a2d1de8b59c2b27142a2d3"
+  },
+  "test_f32_jit_break": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-28T08:09:16+00:00",
+   "sha": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec",
+   "subject": "DO NOT MERGE: CI test, break x86 FP32 GEMM JIT (VMULPS instead of VFMADD231PS)",
    "author": "Alexander Heinecke",
    "merge_base_main": "aff9227e1119341a32a2d1de8b59c2b27142a2d3"
   }
