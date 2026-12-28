@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:53:20+00:00",
+ "generated": "2026-12-28T02:05:00+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6577,6 +6577,15 @@
    "zen5": "7d7ce0e4bbe86af3bbeea2d463dfdae9a5aacfe4",
    "gb300": "7d7ce0e4bbe86af3bbeea2d463dfdae9a5aacfe4"
   },
+  "feature_ghactions": {
+   "arl": "1d486648f4626d4b14415a008bc457a88bcb3349",
+   "rpl": "1d486648f4626d4b14415a008bc457a88bcb3349",
+   "cwf": "1d486648f4626d4b14415a008bc457a88bcb3349",
+   "emr": "1d486648f4626d4b14415a008bc457a88bcb3349",
+   "gnrap": "1d486648f4626d4b14415a008bc457a88bcb3349",
+   "zen5": "1d486648f4626d4b14415a008bc457a88bcb3349",
+   "gb300": "1d486648f4626d4b14415a008bc457a88bcb3349"
+  },
   "feature_perf_ci": {
    "arl": "7d0b3b95f6344913ba731126682b2076dde1ef65",
    "rpl": "7d0b3b95f6344913ba731126682b2076dde1ef65",
@@ -6729,6 +6738,23 @@
    "subject": "Minor comment change",
    "author": "Alexander Heinecke",
    "merge_base_main": "202e6227ffb737de8ee25c631670c6b771154cae"
+  },
+  "feature_ghactions": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-28T01:37:42+00:00",
+   "sha": "1d486648f4626d4b14415a008bc457a88bcb3349",
+   "subject": "CI: Mac mini: use the Intel HTTP(S) proxy remotely; cleanup without clone",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "aff9227e1119341a32a2d1de8b59c2b27142a2d3"
   },
   "feature_perf_ci": {
    "commits": 6,
