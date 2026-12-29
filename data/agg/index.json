@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T02:57:57+00:00",
+ "generated": "2026-12-29T08:58:17+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6559,6 +6559,15 @@
   }
  ],
  "branches": {
+  "ci_required_checks": {
+   "arl": "ef5dfb2675c4ed72f26324ab6f3ac6322ab6d3cc",
+   "rpl": "ef5dfb2675c4ed72f26324ab6f3ac6322ab6d3cc",
+   "cwf": "ef5dfb2675c4ed72f26324ab6f3ac6322ab6d3cc",
+   "emr": "ef5dfb2675c4ed72f26324ab6f3ac6322ab6d3cc",
+   "gnrap": "ef5dfb2675c4ed72f26324ab6f3ac6322ab6d3cc",
+   "zen5": "ef5dfb2675c4ed72f26324ab6f3ac6322ab6d3cc",
+   "gb300": "ef5dfb2675c4ed72f26324ab6f3ac6322ab6d3cc"
+  },
   "feature_1137": {
    "arl": "ca94bd1e56ed860386133a5e4585398001aed990",
    "rpl": "ca94bd1e56ed860386133a5e4585398001aed990",
@@ -6723,6 +6732,23 @@
   }
  },
  "branch_info": {
+  "ci_required_checks": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-29T08:36:29+00:00",
+   "sha": "ef5dfb2675c4ed72f26324ab6f3ac6322ab6d3cc",
+   "subject": "CI: test fork PRs (pull_request, approval required) against the PR head",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "c33390f7997a1c56b065d8e3725bf9fde553421c"
+  },
   "feature_1137": {
    "commits": 2,
    "partitions": [
