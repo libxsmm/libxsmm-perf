@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T09:19:35+00:00",
+ "generated": "2026-12-29T17:40:02+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6713,13 +6713,13 @@
    "gb300": "9e0bd83bd2916073dcdc24599c0b6f5112af6bae"
   },
   "main": {
-   "arl": "c33390f7997a1c56b065d8e3725bf9fde553421c",
-   "rpl": "c33390f7997a1c56b065d8e3725bf9fde553421c",
-   "cwf": "c33390f7997a1c56b065d8e3725bf9fde553421c",
-   "emr": "c33390f7997a1c56b065d8e3725bf9fde553421c",
-   "gnrap": "c33390f7997a1c56b065d8e3725bf9fde553421c",
-   "zen5": "c33390f7997a1c56b065d8e3725bf9fde553421c",
-   "gb300": "c33390f7997a1c56b065d8e3725bf9fde553421c"
+   "arl": "99a0aa54e5810e3735d7d50b27087b88a595ccdd",
+   "rpl": "99a0aa54e5810e3735d7d50b27087b88a595ccdd",
+   "cwf": "99a0aa54e5810e3735d7d50b27087b88a595ccdd",
+   "emr": "99a0aa54e5810e3735d7d50b27087b88a595ccdd",
+   "gnrap": "99a0aa54e5810e3735d7d50b27087b88a595ccdd",
+   "zen5": "99a0aa54e5810e3735d7d50b27087b88a595ccdd",
+   "gb300": "99a0aa54e5810e3735d7d50b27087b88a595ccdd"
   },
   "test_f32_jit_break": {
    "arl": "b1cf5e1a657b55a9153f2f1c2aabd4cd26ac19ec",
@@ -7031,7 +7031,7 @@
    "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
   },
   "main": {
-   "commits": 17,
+   "commits": 18,
    "partitions": [
     "arl",
     "rpl",
@@ -7041,11 +7041,11 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-29T02:31:32+00:00",
-   "sha": "c33390f7997a1c56b065d8e3725bf9fde553421c",
-   "subject": "x86 GEMM: fused-broadcast kernel for native F16 (VFMADD231PH) single-vector M blocks (#1160)",
+   "last_run": "2026-12-29T17:12:39+00:00",
+   "sha": "99a0aa54e5810e3735d7d50b27087b88a595ccdd",
+   "subject": "CI: per-workflow Status job as required check (replaces Buildkite checks) (#1162)",
    "author": "Alexander Heinecke",
-   "merge_base_main": "c33390f7997a1c56b065d8e3725bf9fde553421c"
+   "merge_base_main": "99a0aa54e5810e3735d7d50b27087b88a595ccdd"
   },
   "test_f32_jit_break": {
    "commits": 1,
