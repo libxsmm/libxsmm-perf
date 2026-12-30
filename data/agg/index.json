@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:51:00+00:00",
+ "generated": "2026-12-30T18:26:47+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6677,13 +6677,13 @@
    "gb300": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701"
   },
   "fix_1156_pr4": {
-   "arl": "1b0fa0535ef8aa95c2eded81e97df825695e965c",
-   "rpl": "1b0fa0535ef8aa95c2eded81e97df825695e965c",
-   "cwf": "1b0fa0535ef8aa95c2eded81e97df825695e965c",
-   "emr": "1b0fa0535ef8aa95c2eded81e97df825695e965c",
-   "gnrap": "1b0fa0535ef8aa95c2eded81e97df825695e965c",
-   "zen5": "1b0fa0535ef8aa95c2eded81e97df825695e965c",
-   "gb300": "1b0fa0535ef8aa95c2eded81e97df825695e965c"
+   "arl": "c5993d3da3d758948146ef8cf090611c9507ccdc",
+   "rpl": "c5993d3da3d758948146ef8cf090611c9507ccdc",
+   "cwf": "c5993d3da3d758948146ef8cf090611c9507ccdc",
+   "emr": "c5993d3da3d758948146ef8cf090611c9507ccdc",
+   "gnrap": "c5993d3da3d758948146ef8cf090611c9507ccdc",
+   "zen5": "c5993d3da3d758948146ef8cf090611c9507ccdc",
+   "gb300": "c5993d3da3d758948146ef8cf090611c9507ccdc"
   },
   "fix_doc": {
    "arl": "5252c8d08c6a88ddde2f624b936c6a65bd0eed6c",
@@ -6999,7 +6999,7 @@
    "merge_base_main": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57"
   },
   "fix_1156_pr4": {
-   "commits": 1,
+   "commits": 2,
    "partitions": [
     "arl",
     "rpl",
@@ -7009,9 +7009,9 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-30T08:58:24+00:00",
-   "sha": "1b0fa0535ef8aa95c2eded81e97df825695e965c",
-   "subject": "gemm_kernel: store_cp buffers do not shadow the l_cp loop variables (-Wshadow)",
+   "last_run": "2026-12-30T18:01:48+00:00",
+   "sha": "c5993d3da3d758948146ef8cf090611c9507ccdc",
+   "subject": "Review: store_cp requires flag-free ReLU or sigmoid, I8xI8 store_cp with F32 C only (#1156)",
    "author": "Alexander Heinecke",
    "merge_base_main": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57"
   },
