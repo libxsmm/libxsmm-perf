@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:48:33+00:00",
+ "generated": "2026-12-30T07:19:46+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6658,6 +6658,15 @@
    "zen5": "0566ba13e9b282292759f94b8379d922cc2a541a",
    "gb300": "0566ba13e9b282292759f94b8379d922cc2a541a"
   },
+  "fix_1156_pr2": {
+   "arl": "162970010bd486f34ec386c4f00714456b9cdd51",
+   "rpl": "162970010bd486f34ec386c4f00714456b9cdd51",
+   "cwf": "162970010bd486f34ec386c4f00714456b9cdd51",
+   "emr": "162970010bd486f34ec386c4f00714456b9cdd51",
+   "gnrap": "162970010bd486f34ec386c4f00714456b9cdd51",
+   "zen5": "162970010bd486f34ec386c4f00714456b9cdd51",
+   "gb300": "162970010bd486f34ec386c4f00714456b9cdd51"
+  },
   "fix_doc": {
    "arl": "5252c8d08c6a88ddde2f624b936c6a65bd0eed6c",
    "rpl": "5252c8d08c6a88ddde2f624b936c6a65bd0eed6c",
@@ -6934,6 +6943,23 @@
    "last_run": "2026-12-30T03:26:53+00:00",
    "sha": "0566ba13e9b282292759f94b8379d922cc2a541a",
    "subject": "GEMM fusion: reject what is not implemented (#1156, part 1)",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57"
+  },
+  "fix_1156_pr2": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-30T06:52:26+00:00",
+   "sha": "162970010bd486f34ec386c4f00714456b9cdd51",
+   "subject": "Review: F16 FMA propagates a quiet NaN without FE_INVALID (#1156)",
    "author": "Alexander Heinecke",
    "merge_base_main": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57"
   },
