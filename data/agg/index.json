@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T09:21:17+00:00",
+ "generated": "2026-12-30T17:51:00+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6668,13 +6668,13 @@
    "gb300": "162970010bd486f34ec386c4f00714456b9cdd51"
   },
   "fix_1156_pr3": {
-   "arl": "5714a525819e734beb480a7ce2e6f56a306c0b2d",
-   "rpl": "5714a525819e734beb480a7ce2e6f56a306c0b2d",
-   "cwf": "5714a525819e734beb480a7ce2e6f56a306c0b2d",
-   "emr": "5714a525819e734beb480a7ce2e6f56a306c0b2d",
-   "gnrap": "5714a525819e734beb480a7ce2e6f56a306c0b2d",
-   "zen5": "5714a525819e734beb480a7ce2e6f56a306c0b2d",
-   "gb300": "5714a525819e734beb480a7ce2e6f56a306c0b2d"
+   "arl": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701",
+   "rpl": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701",
+   "cwf": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701",
+   "emr": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701",
+   "gnrap": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701",
+   "zen5": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701",
+   "gb300": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701"
   },
   "fix_1156_pr4": {
    "arl": "1b0fa0535ef8aa95c2eded81e97df825695e965c",
@@ -6982,7 +6982,7 @@
    "merge_base_main": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57"
   },
   "fix_1156_pr3": {
-   "commits": 1,
+   "commits": 2,
    "partitions": [
     "arl",
     "rpl",
@@ -6992,9 +6992,9 @@
     "zen5",
     "gb300"
    ],
-   "last_run": "2026-12-30T07:48:28+00:00",
-   "sha": "5714a525819e734beb480a7ce2e6f56a306c0b2d",
-   "subject": "GEMM fusion: reject an activation stored to Cp (store_cp) (#1156)",
+   "last_run": "2026-12-30T17:26:01+00:00",
+   "sha": "4e5aea26999b0d42b00a1a3bf5b4700eec68a701",
+   "subject": "Review: F16 C with an F16 bias and beta=1 uses the split store (single rounding) (#1156)",
    "author": "Alexander Heinecke",
    "merge_base_main": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57"
   },
