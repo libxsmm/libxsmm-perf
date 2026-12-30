@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:55:45+00:00",
+ "generated": "2026-12-30T23:57:40+00:00",
  "repo_url": "https://github.com/libxsmm/libxsmm",
  "partitions": [
   "arl",
@@ -6757,6 +6757,15 @@
    "zen5": "9e0bd83bd2916073dcdc24599c0b6f5112af6bae",
    "gb300": "9e0bd83bd2916073dcdc24599c0b6f5112af6bae"
   },
+  "fix_zeroupper": {
+   "arl": "8dc5e7a4f94c5739914b4af0569ac18f75c58060",
+   "rpl": "8dc5e7a4f94c5739914b4af0569ac18f75c58060",
+   "cwf": "8dc5e7a4f94c5739914b4af0569ac18f75c58060",
+   "emr": "8dc5e7a4f94c5739914b4af0569ac18f75c58060",
+   "gnrap": "8dc5e7a4f94c5739914b4af0569ac18f75c58060",
+   "zen5": "8dc5e7a4f94c5739914b4af0569ac18f75c58060",
+   "gb300": "8dc5e7a4f94c5739914b4af0569ac18f75c58060"
+  },
   "main": {
    "arl": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57",
    "rpl": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57",
@@ -7159,6 +7168,23 @@
    "subject": "Remove legacy toolchain versions from launcher",
    "author": "Alexander Heinecke",
    "merge_base_main": "d80172b7d8e1b50f0661de06a9dfa699c996f154"
+  },
+  "fix_zeroupper": {
+   "commits": 1,
+   "partitions": [
+    "arl",
+    "rpl",
+    "cwf",
+    "emr",
+    "gnrap",
+    "zen5",
+    "gb300"
+   ],
+   "last_run": "2026-12-30T23:30:12+00:00",
+   "sha": "8dc5e7a4f94c5739914b4af0569ac18f75c58060",
+   "subject": "Review: recheck the buffer space before VZEROUPPER/ret after the Windows register restore",
+   "author": "Alexander Heinecke",
+   "merge_base_main": "e5ef1ff561f90ca153b0feff3c369ed5180b9b57"
   },
   "main": {
    "commits": 19,
